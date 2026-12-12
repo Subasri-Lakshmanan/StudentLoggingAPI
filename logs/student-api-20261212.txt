@@ -1,0 +1,5 @@
+2026-12-12 15:54:34.376 +05:30 [INF] Student Logging API started successfully
+2026-12-12 15:54:34.802 +05:30 [INF] Now listening on: http://localhost:5012
+2026-12-12 15:54:34.891 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-12 15:54:34.893 +05:30 [INF] Hosting environment: Development
+2026-12-12 15:54:34.896 +05:30 [INF] Content root path: C:\HCL\Module_Wise_Assignments\StudentLoggingAPI\StudentLoggingAPI\StudentLoggingAPI
